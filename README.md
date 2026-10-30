@@ -1,12 +1,12 @@
 # AssilOS (Codenamed Aurès) 💾
-[![Made in Algeria](https://www.madeinalgeria.dev/badge/assilos.svg)](https://www.madeinalgeria.dev/projects/assilos) [![License](https://img.shields.io/badge/License-apache--2.0-orange.svg)](https://opensource.org/licenses/BSD-2-Clause) [![Made in Algeria](https://img.shields.io/badge/Made%20in-Algeria-green.svg)](https://en.wikipedia.org/wiki/Batna,_Algeria)
+[![Made in Algeria](https://www.madeinalgeria.dev/badge/assilos.svg)](https://www.madeinalgeria.dev/projects/assilos) [![License](https://img.shields.io/badge/License-bsd+patent-orange.svg)](https://opensource.org/licenses/BSD-2-Clause) [![Made in Algeria](https://img.shields.io/badge/Made%20in-Algeria-green.svg)](https://en.wikipedia.org/wiki/Batna,_Algeria)
 [![Stand With Palestine](https://raw.githubusercontent.com/TheBSD/StandWithPalestine/main/banner-no-action.svg)](https://thebsd.github.io/StandWithPalestine)
 
 
 AssilOS is monolithc boot-sector operating system that based on bootOS, is it not linux-based.
 
 ### license
-AssilOS is released under Apache 2.0 license, you can modify, sell, redistribute under Apache 2.0 terms, see [License](LICENSE).
+AssilOS is released under BSD+Patent license, you can modify, sell, redistribute under BSD terms, see [License](LICENSE).
 
 ### screenshot
 ![screenshot](SCREENSHOT.PNG)
@@ -15,7 +15,7 @@ AssilOS is released under Apache 2.0 license, you can modify, sell, redistribute
 - linux distros/BSD/macOS/windows/Android (via Termux)
 - CSM enabled
 - QEMU (recommanded)
-- virtualbox (opetional)
+- virtualbox (optional)
 - DOSBox-X (optional)
 - NASM assembler
 
