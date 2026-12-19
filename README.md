@@ -36,3 +36,15 @@ AssilOS is released under BSD+Patent license, you can modify, sell, redistribute
 
 ### build instruction
 nasm -f bin os.asm -l os.lst -o os.img
+
+### Program example
+$enter+
+hbb 17 7c 8a 07 84 c0 74 0c 53 b4 0e bb 0f 00 cd+
+h10 5b 43 eb ee cd 20 68 65 6c 6c 6f 2c 20 61 73+
+h73 69 6c 0d 0a 00+
+h+
+*assil+
+$assil+
+hello, assil
+$
+
